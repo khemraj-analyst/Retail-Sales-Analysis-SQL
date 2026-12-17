@@ -46,6 +46,6 @@ The dataset contains retail transaction details, including transaction ID, sale 
 
 ## Author
 Khemraj
-LinkedIn: [Connect with me](https://www.linkedin.com/in/khema-ram-7a84733a7/)
+LinkedIn: [Connect with me](https://www.linkedin.com/in/khemraj-analyst/)
 
 Aspiring Data Analyst | PostgreSQL | SQL
